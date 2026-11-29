@@ -16,6 +16,8 @@ website:
         href: index.qmd
       - text: "Publications"
         href: publications.qmd
+      - text: "Podcasts"
+        href: podcasts.qmd
       - text: "Build & Crash Archive"
         menu:
           - text: "Archive Posts (2010–2017)"

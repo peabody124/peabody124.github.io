@@ -1,0 +1,100 @@
+---
+title: "Podcasts & Webinars"
+subtitle: "Selected podcast appearances, grand rounds, and invited webinars on AI-powered biomechanics and precision rehabilitation"
+page-layout: full
+title-block-banner: true
+toc: false
+---
+
+```{=html}
+<div class="publications-list">
+
+  <article class="pub-card pub-card-no-thumb">
+    <div class="pub-body">
+      <div class="pub-badges pub-badges-inline">
+        <span class="pub-year-pill">Nov 2026</span>
+        <span class="pub-venue-pill pub-venue-medical">Webinar</span>
+      </div>
+      <h3 class="pub-title">
+        <a href="https://asia-spinalinjury.org/tscir-webinars/" target="_blank" rel="noopener">
+          The ASIA Data Science Challenge – From the Idea to the Leaderboard
+        </a>
+      </h3>
+      <div class="pub-authors">
+        Presenters: <span class="me-author">R. James Cotton, MD, PhD</span>; Sarah Brüningk, PhD; Abel Torres Espin, PhD &middot; Moderator: Jose Zariffa, PhD
+      </div>
+      <div class="pub-venue">
+        American Spinal Injury Association (ASIA) &mdash; <em>Topics in Spinal Cord Injury Rehabilitation (TSCIR)</em> Webinar Series &middot; November 20, 2026
+      </div>
+      <p class="pub-summary">
+        Discussion of ASIA's data science challenge in spinal cord injury rehabilitation—from framing the clinical problem and benchmark leaderboard to winning solutions, interdisciplinary integration strategies, and lessons learned.
+      </p>
+      <div class="pub-links">
+        <a class="pub-btn pub-btn-project" href="https://asia-spinalinjury.org/tscir-webinars/" target="_blank" rel="noopener">
+          <i class="fa-solid fa-video" aria-hidden="true"></i> TSCIR Webinars
+        </a>
+      </div>
+    </div>
+  </article>
+
+  <article class="pub-card pub-card-no-thumb">
+    <div class="pub-body">
+      <div class="pub-badges pub-badges-inline">
+        <span class="pub-year-pill">Jul–Aug 2025</span>
+        <span class="pub-venue-pill pub-venue-neuro">Podcast (2-Part Series)</span>
+      </div>
+      <h3 class="pub-title">
+        <a href="https://ruskinsights.libsyn.com/dr-ronald-james-cotton-grand-rounds-opportunities-of-ai-powered-gait-analysis-for-rehabilitation-part-1" target="_blank" rel="noopener">
+          Grand Rounds: Opportunities of AI-Powered Gait Analysis for Rehabilitation (Parts 1 &amp; 2)
+        </a>
+      </h3>
+      <div class="pub-authors">
+        Guest: <span class="me-author">R. James Cotton, MD, PhD</span> (Dr. Ronald James Cotton) &middot; Host: Tom Elwood, MD
+      </div>
+      <div class="pub-venue">
+        NYU Langone Rusk Rehabilitation &mdash; <em>Rusk Insights on Rehabilitation Medicine</em> &middot; July 30 &amp; August 13, 2025
+      </div>
+      <p class="pub-summary">
+        Two-part Grand Rounds podcast conversation on how computer vision, markerless motion capture, biomechanical modeling, and machine learning make quantitative gait analysis clinically accessible to guide precision rehabilitation.
+      </p>
+      <div class="pub-links">
+        <a class="pub-btn pub-btn-project" href="https://ruskinsights.libsyn.com/dr-ronald-james-cotton-grand-rounds-opportunities-of-ai-powered-gait-analysis-for-rehabilitation-part-1" target="_blank" rel="noopener">
+          <i class="fa-solid fa-podcast" aria-hidden="true"></i> Listen: Part 1 (Jul 30, 2025)
+        </a>
+        <a class="pub-btn pub-btn-project" href="https://ruskinsights.libsyn.com/dr-ronald-james-cotton-grand-rounds-opportunities-of-ai-powered-gait-analysis-for-rehabilitation-part-2" target="_blank" rel="noopener">
+          <i class="fa-solid fa-podcast" aria-hidden="true"></i> Listen: Part 2 (Aug 13, 2025)
+        </a>
+      </div>
+    </div>
+  </article>
+
+  <article class="pub-card pub-card-no-thumb">
+    <div class="pub-body">
+      <div class="pub-badges pub-badges-inline">
+        <span class="pub-year-pill">Jun 2025</span>
+        <span class="pub-venue-pill pub-venue-ieee">Webinar</span>
+      </div>
+      <h3 class="pub-title">
+        <a href="https://mobilize.stanford.edu/webinar-clinically-accessible-movement-analysis-using-single-and-multiview-video/" target="_blank" rel="noopener">
+          Clinically Accessible Movement Analysis Using Single and Multiview Video
+        </a>
+      </h3>
+      <div class="pub-authors">
+        Speaker: <span class="me-author">R. James Cotton, MD, PhD</span>
+      </div>
+      <div class="pub-venue">
+        Stanford Mobilize Center &amp; RESTORE Center Webinar &middot; June 25, 2025
+      </div>
+      <p class="pub-summary">
+        Advances in markerless motion capture from single-camera and multiview video, combining high-performance biomechanical simulators (MuJoCo), large clinical datasets, and imitation learning to infer kinematics, torques, and muscle activations for scalable clinical movement analysis.
+      </p>
+      <div class="pub-links">
+        <a class="pub-btn pub-btn-project" href="https://mobilize.stanford.edu/webinar-clinically-accessible-movement-analysis-using-single-and-multiview-video/" target="_blank" rel="noopener">
+          <i class="fa-solid fa-video" aria-hidden="true"></i> Watch Webinar
+        </a>
+      </div>
+    </div>
+  </article>
+
+</div>
+```
