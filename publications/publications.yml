@@ -3,6 +3,24 @@
 #         summary, image, primary_url, project_url, ieee_url, journal_url,
 #         journal_label, pubmed_url, arxiv_url, biorxiv_url, code_url, categories
 
+- title: "Walking Speed and Step Length in Clinical Gait from a Moving Handheld Smartphone"
+  date: "2026-11-30"
+  year: 2026
+  author: "J. D. Peiffer, Kunal Shah, Shawana Anarwala, Kayan Abdou, Rujvee Patel, Brenton Pennicooke, R. James Cotton"
+  authors_display: "J. D. Peiffer, Kunal Shah, Shawana Anarwala, Kayan Abdou, Rujvee Patel, Brenton Pennicooke, R. James Cotton"
+  venue: "arXiv Preprint"
+  venue_short: "arXiv"
+  venue_type: "preprint"
+  summary: "We combine feed-forward scene and camera reconstruction with monocular biomechanical pose estimation and a sequence solver to recover metric scale (2.6%), walking speed (0.016 m/s error without height; 0.012 m/s with height), spatiotemporal gait parameters (~1 cm bias), and 3D joint angles (~6°) from a single moving handheld smartphone across 48 clinical participants."
+  image: "publications/figures/arxiv-2611_41467.jpg"
+  primary_url: "https://arxiv.org/abs/2611.41467"
+  arxiv_url: "https://arxiv.org/abs/2611.41467"
+  categories:
+    - "Markerless Motion Capture"
+    - "Biomechanics"
+    - "Clinical & Rehabilitation"
+    - "Preprints"
+
 - title: "Probabilistic Monocular Biomechanical Reconstruction via Guided Flow Matching"
   date: "2026-11-25"
   year: 2026
