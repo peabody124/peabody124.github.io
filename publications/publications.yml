@@ -3,6 +3,23 @@
 #         summary, image, primary_url, project_url, ieee_url, journal_url,
 #         journal_label, pubmed_url, arxiv_url, biorxiv_url, code_url, categories
 
+- title: "Z-Twin: From Anatomy Atlas to Physics Simulation of the Human Body — Contracting Soft-Tissue Muscles Produce Functional Movement"
+  date: "2026-12-03"
+  year: 2026
+  author: "Tim Unger, R. James Cotton"
+  authors_display: "Tim Unger, R. James Cotton"
+  venue: "arXiv Preprint"
+  venue_short: "arXiv"
+  venue_type: "preprint"
+  summary: "We present an anatomy-first approach to human digital twins that converts the open Z-Anatomy atlas into a GPU-accelerated volumetric finite-element (FEM) model of both lower limbs where Hill-type muscle forces act as fibre-direction stress within soft tissue. Driven by an RL policy trained on a reduced model and transferred unchanged, the volumetric model walks 4.9 m in 7 s without falling (111 steps/min vs. 109 reference; hip, knee, and ankle RMSE 8.5°, 8.6°, and 9.0°)."
+  image: "publications/figures/arxiv-2612_05768.jpg"
+  primary_url: "https://arxiv.org/abs/2612.05768"
+  arxiv_url: "https://arxiv.org/abs/2612.05768"
+  categories:
+    - "Biomechanics"
+    - "AI & Foundation Models"
+    - "Preprints"
+
 - title: "Walking Speed and Step Length in Clinical Gait from a Moving Handheld Smartphone"
   date: "2026-11-30"
   year: 2026
