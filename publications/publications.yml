@@ -3,6 +3,23 @@
 #         summary, image, primary_url, project_url, ieee_url, journal_url,
 #         journal_label, pubmed_url, arxiv_url, biorxiv_url, code_url, categories
 
+- title: "Single-Camera Gait Monitoring After Botulinum Toxin in Hereditary Spastic Paraplegia"
+  date: "2026-12-08"
+  year: 2026
+  author: "Antonio Gogeascoechea, Julius Rominger, Luca Dürkop, Johanna Roller, Ludger Schöls, R. James Cotton, Winfried Ilg, Daniel Häufle"
+  authors_display: "Antonio Gogeascoechea, Julius Rominger, Luca Dürkop, Johanna Roller, Ludger Schöls, R. James Cotton, Winfried Ilg, Daniel Häufle"
+  venue: "arXiv Preprint"
+  venue_short: "arXiv"
+  venue_type: "preprint"
+  summary: "We evaluate whether single-camera markerless biomechanical gait analysis can detect post-botulinum-toxin gait changes in hereditary spastic paraplegia (HSP) compared against synchronized marker-based motion capture and surface EMG. Single-camera video achieved 2.7° hip, 3.5° knee, and 3.8° ankle RMS errors and detected 93% of marker-detected spatiotemporal changes (100% in stride time and stance duration), showing its utility for routine clinical monitoring."
+  primary_url: "https://arxiv.org/abs/2612.08093"
+  arxiv_url: "https://arxiv.org/abs/2612.08093"
+  categories:
+    - "Markerless Motion Capture"
+    - "Biomechanics"
+    - "Clinical & Rehabilitation"
+    - "Preprints"
+
 - title: "Z-Twin: From Anatomy Atlas to Physics Simulation of the Human Body — Contracting Soft-Tissue Muscles Produce Functional Movement"
   date: "2026-12-03"
   year: 2026
